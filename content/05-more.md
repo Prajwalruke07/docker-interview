@@ -8,6 +8,7 @@
 @boxes Entrypoint | Args
 > The image defines both. :: *Entrypoint: java -jar app.jar ; *Args: port 80
 > You run with other arguments. :: *Args: port 90
+> The final command is built from both. :: *Entrypoint: java -jar app.jar --server.port=9090
 ```dockerfile
 ARG JAVA_VERSION=25
 FROM eclipse-temurin:${JAVA_VERSION}-jre
